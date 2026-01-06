@@ -1,0 +1,24 @@
+<div class="login-box">
+  <h2>Login</h2>
+
+  <!-- Two-way Data Binding -->
+  <input
+    type="text"
+    placeholder="Username"
+    [(ngModel)]="username"
+  />
+
+  <input
+    type="password"
+    placeholder="Password"
+    [(ngModel)]="password"
+  />
+
+  <!-- Event Binding -->
+  <button (click)="login()">Login</button>
+
+  <!-- Interpolation -->
+  <p class="error" *ngIf="errorMessage">
+    {{ errorMessage }}
+  </p>
+</div>
